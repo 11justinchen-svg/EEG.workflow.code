@@ -1,0 +1,301 @@
+{
+  "main": {
+    "id": "4cfa1db62d720628",
+    "type": "split",
+    "children": [
+      {
+        "id": "562b7025d7c48cf0",
+        "type": "split",
+        "children": [
+          {
+            "id": "92b8a66e1851ba4a",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "4374b5253e02445b",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "04-Code/Graph Theory Metrics.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Graph Theory Metrics"
+                }
+              }
+            ]
+          },
+          {
+            "id": "8e746477189e90df",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "baee10c7014f8dcb",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "terminal:terminal",
+                  "state": {
+                    "terminal:terminal": {
+                      "cwd": "/Users/justin/Documents/EEG 9th/EEG 9th",
+                      "focus": false,
+                      "profile": {
+                        "args": [
+                          "--login"
+                        ],
+                        "executable": "/bin/zsh",
+                        "followTheme": true,
+                        "name": "",
+                        "platforms": {
+                          "darwin": true
+                        },
+                        "pythonExecutable": "python3",
+                        "restoreHistory": false,
+                        "rightClickAction": "copyPaste",
+                        "successExitCodes": [
+                          "0",
+                          "SIGINT",
+                          "SIGTERM"
+                        ],
+                        "terminalOptions": {
+                          "documentOverride": null
+                        },
+                        "type": "integrated",
+                        "useWin32Conhost": true
+                      },
+                      "serial": null
+                    }
+                  },
+                  "pinned": true,
+                  "icon": "terminal",
+                  "title": "Terminal: ✳ Organize EEG-Scaffold-ISEF research project"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal"
+      },
+      {
+        "id": "6a7da76ce406efd6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9cccee9848e1005f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03-Pipeline/Phase 1 - EEG Connectivity.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Phase 1 - EEG Connectivity"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7565a6ccbcaba757",
+    "type": "split",
+    "children": [
+      {
+        "id": "cbb58e6872ec2123",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2ed6af0d05d93006",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "426d1c5b5ee52f89",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "1569271b6f18aa7a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2ee397b5a953c27e",
+    "type": "split",
+    "children": [
+      {
+        "id": "c2844f23af434194",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8359a7b8d36c0aaf",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "03-Pipeline/Phase 1 - EEG Connectivity.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Phase 1 - EEG Connectivity"
+            }
+          },
+          {
+            "id": "40337f9f7d0d3e01",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "03-Pipeline/Phase 1 - EEG Connectivity.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Phase 1 - EEG Connectivity"
+            }
+          },
+          {
+            "id": "e811724b9c4edbe0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b3fe93d66d8a1295",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "12148704cb15fae8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "03-Pipeline/Phase 1 - EEG Connectivity.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Phase 1 - EEG Connectivity"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "terminal:Open terminal": false
+    }
+  },
+  "active": "9cccee9848e1005f",
+  "lastOpenFiles": [
+    "04-Code/Graph Theory Metrics.md",
+    "04-Code/ML Classification.md",
+    "04-Code/Preprocessing Pipeline.md",
+    "04-Code/Connectivity Computation.md",
+    "04-Code/Bugs and Fixes.md",
+    "10-Daily-Log/2026-04-14.md",
+    "10-Daily-Log",
+    "08-People/School Sponsor.md",
+    "09-Paper/Discussion.md",
+    "09-Paper/Results.md",
+    "09-Paper/Methods.md",
+    "09-Paper/Introduction.md",
+    "08-People/Professor Outreach Tracker.md",
+    "09-Paper/Draft Outline.md",
+    "09-Paper",
+    "08-People/Mentor Notes.md",
+    "08-People",
+    "07-Competition/CSEF Forms Checklist.md",
+    "07-Competition/Patient Cards.md",
+    "07-Competition/Judge Q&A Prep.md",
+    "07-Competition/60-Second Pitch.md",
+    "07-Competition/Poster Layout.md",
+    "07-Competition/Timeline.md",
+    "07-Competition",
+    "06-Statistics/Figures and Plots.md",
+    "06-Statistics/Statistical Tests Reference.md",
+    "06-Statistics/Biomarker Results Table.md",
+    "06-Statistics",
+    "05-Data/My EEG Recordings.md",
+    "05-Data/PhysioNet Motor Imagery.md",
+    "05-Data/ATLAS v2.0.md",
+    "05-Data",
+    "04-Code",
+    "03-Pipeline",
+    "02-Concepts",
+    "01-Literature"
+  ]
+}
